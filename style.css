@@ -1,0 +1,27 @@
+
+/* element name */
+h1 { 
+    color:blue;
+}
+
+h1 {
+    color: green;
+}
+
+
+
+/* CLASS NAME*/
+
+.title {
+    color: red;
+    font-family:"arial",sans-serif;
+}
+
+
+/* id name */
+#heading {
+    color: orange;
+}
+
+
+
