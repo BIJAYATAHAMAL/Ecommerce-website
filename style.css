@@ -20,8 +20,142 @@ h1 {
 
 /* id name */
 #heading {
-    color: orange;
+    color: #ffffff; /* 0-9,A,B,C,D,E,F*/
 }
+
+p {
+    color: rgb(78,12,0); /* RGB range : 0-255*/
+    background-color: lightblue;
+    text-align:justify;
+}
+
+/* text properties*/
+
+h1 {
+    text-align : center ; /* LEFT, RIGHT,CENTRE,JUSTIFY*/
+    text-decoration: underline;
+    text-transform: uppercase;
+    text-shadow: -2px -2px 5px rgb(17, 160, 243); /* horizontal vertical spread color*/
+}
+
+p {
+    text-align:justify;
+    text-transform: capitalize;
+    word-spacing: 2px;
+    letter-spacing: 2px;
+    line-height: 1.5;
+}
+
+/* font properties*/
+
+p {
+    font-family: 'Franklin Gothic Medium', sans-serif;
+    font-size:150 px;
+    font-weight: lighter;
+    font-style: italic;
+}
+
+
+/* box model properties*/
+
+.box {
+    background-color: rgb(36, 110, 85);
+    height: 200px;
+    width: 300px;
+    margin: 40px;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    border:6px solid black ; /* size type color*/
+    padding:20px;
+
+}
+
+
+/* display properties*/
+
+h1 {
+    display: block; /* block, inline, none , grid, flex */ 
+    background-color:whitesmoke;
+
+}
+
+
+/* position properties*/
+.box {
+    position: relative;
+    top:0;
+    left: 0;
+    z-index: 10;
+
+}
+
+
+.card {
+    background-color: red;
+    height: 300px;
+    width: 200px;
+    position: relative; /* static sticky  fixed  absolute */
+    box-shadow: 2px  4px  20px black ;
+    border-radius: 50%;
+    
+}
+
+.card-item {
+    background-color: navy;
+    height: 100px;
+    width: 100px;
+    position:fixed ;
+    top: 10px;
+    left: 10px;
+    z-index:11;
+    opacity: 0.8;
+    border-radius: 10px;
+    
+}
+
+ul {
+    list-style: square;
+
+}
+
+ol {
+    list-style-type: lower-roman;
+}
+
+
+.link {
+    text-decoration: none;
+}
+
+.link :hover {
+    color:coral;
+}
+
+
+button:hover {
+    background-color: teal;
+
+}
+
+button:active {
+    background-color: chocolate;
+
+}
+
+input:hover {
+    background-color: red;
+}
+
+input:focus {
+    background-color: yellow;
+}
+
+
+
+
+
+
+
 
 
 
