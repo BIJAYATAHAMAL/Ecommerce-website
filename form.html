@@ -6,6 +6,7 @@
     <meta  name="description" content="register form for students" />
     <!-- <meta  name="keywords" content="register,form,students" /> -->
     <meta property="og:description" content="register form for students" />
+    <link rel="icon" href="images/favicon.ico"/>
     
     <title>Register Form</title>
 </head>
@@ -13,18 +14,18 @@
 <form>
     <div>
     <label for="fullname"> Name</label>
-    <input id="fullname" type="text" name="fullname" placeholder="enter your name"/>
+    <input id="fullname" type="text" name="fullname" placeholder="enter your name" maxlength="20" minlength="2"  autofocus required/>
     </div>
 
     <div>
     <label for="Age">Age</label>
-    <input type="number" id="Age" name="age" placeholder="enter your age"/>
+    <input type="number" id="Age" name="age" placeholder="enter your age"  max="1000" min="0" required />
     </div>
     
 
     <div>
     <label for="phoneNumber">phone number</label>
-    <input type="tel" id="phoneNumber" name="phonenumber" placeholder="enter your phone number"/>
+    <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="enter your phone number" disabled/>
     </div>
 
     <div>
@@ -60,10 +61,10 @@
         <label for="male">male</label>
         <input type="radio" id="male" name="Gender" value="M" checked/>
 
-        <lable for="female">female</lable>
+        <label for="female">female</label>
         <input type="radio" id="female" name="Gender" value="F"/>
 
-        <lable for="other">other</lable>
+        <label for="other">other</label>
         <input type="radio" id="other" name="Gender" value="O"/>
     </div>
 
@@ -105,7 +106,7 @@
         <label for="province">province</label>
         <select name="province" id="province">
             <option value="koshi">koshi</option>
-            <option value="Bagmati">Bagmati</option>
+            <option value="Bagmati" selected>Bagmati</option>
             <option value="Gandaki">Gandaki</option>
         </select>
     </div>
@@ -116,8 +117,8 @@
     </div>
 
     
-    <input type="reset">
-    <input type="submit" value="submit form ">
+    <input type="reset" title="reset">
+    <input type="submit" value="submit form " title="submit form">
     
 
 </form>
