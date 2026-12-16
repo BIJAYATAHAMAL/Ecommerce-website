@@ -116,7 +116,9 @@ h1 {
 ul {
     list-style: square;
 
+
 }
+
 
 ol {
     list-style-type: lower-roman;
@@ -150,6 +152,34 @@ input:focus {
     background-color: yellow;
 }
 
+input:disabled {
+    background-color: orange;
+}
+
+input:required {
+    border: 1px solid purple;
+}
+
+ul li:first-child {
+    color: blueviolet;
+}
+
+ul li:last-child {
+    color: chartreuse;
+}
+
+ul li:nth-child(3) {
+    color: crimson;
+}
+
+ol li:nth-child(2n-1) {
+    color:magenta;
+
+}
+
+ol li:nth-child(2n){
+    color:cyan
+}
 
 
 
