@@ -180,6 +180,32 @@ ol li:nth-child(2n-1) {
 ol li:nth-child(2n){
     color:cyan
 }
+:root{
+    font-size: 26px;
+}
+
+/*.section {
+    font-size: 12px;
+}*/
+
+/*units: px(pixel) , % ,em(relative to parent) , rem(relative to root) ,vh(viewing height),
+vw(viewing width),in(inch),cm(centimeter)*/
+h3 { 
+    /*font-size: 32px; */
+    font-size: 1.5rem;
+    font-size: 3em;
+
+}
+
+/*
+rem/em: font-size,margin,padding,gap
+px: border,border-radius,top,left,bottom,right,shadow,*/
+
+.container {
+    height: 20vh;
+    width: 40%;
+    background-color: cornflowerblue;
+}
 
 
 

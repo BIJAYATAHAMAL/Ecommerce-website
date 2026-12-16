@@ -4,10 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <style>
+    
+    <!--
+   <style>
       table,
       td,
-      th {
+     th {
         border: 1px solid black;
       }
 
@@ -29,7 +31,46 @@
       table tbody tr:hover {
         background-color: azure;
       }
+    </style> -->
+
+    <style>
+      table , td , th {
+        border: 1px solid black;
+      }
+
+     /* td {
+        border: 1px solid black;
+      }
+
+      th {
+        border: 1px solid black;
+      } */
+
+      table {
+        border-collapse: collapse;
+        width: 100%;
+      }
+
+
+      td,th {
+        padding: 5px;
+        text-align: center;
+        
+      }
+
+      table tbody tr:nth-child(2n){
+        background-color: aquamarine;
+
+      }
+
+      table tbody tr:hover {
+        background-color: beige;
+      }
+
+
+
     </style>
+
   </head>
   <body>
     <table>
