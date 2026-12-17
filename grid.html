@@ -21,13 +21,43 @@
             display: grid;
             /*grid-template-columns: 1fr 1fr 1fr 1fr;*/
             gap: 1rem;
-            grid-template-columns: repeat(3,1fr);
-            grid-template-areas: "one seven five" "two four six" "three eight .";
+           /* grid-template-columns: repeat(3,1fr);
+            grid-template-areas: "one seven five" "two four six" "three eight ."; */
             text-align: center;
             align-items: center;
 
         }
 
+
+        .grid-box{
+            grid-template-columns: 1fr;
+        }
+
+
+        /*tablet size*/
+        @media (min-width:481px) and (max-width:768px) {
+            .grid-box{
+            grid-template-columns: 1fr 1fr;
+
+            }
+        }
+
+        /* large tablet size*/
+        @media (min-width:769px) and (max-width:1200px) {
+            .grid-box{
+            grid-template-columns: 1fr 1fr 1fr;
+
+            }
+        }
+
+        /*laptop size*/
+        @media (min-width:1200px) {
+            .grid-box{
+            grid-template-columns: (4 1fr);
+
+            }
+        }
+/*
         .box.one{
             height: 150px;
         }
@@ -64,7 +94,7 @@
             grid-area: eight;
         }
 
-        
+    */    
     </style>
 </head>
 <body>
