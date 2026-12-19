@@ -1,0 +1,267 @@
+:root{
+    --primary-color:#6A89A7;
+    --secondary-color: #68BA7F;
+    --text-color: #e8acf0;
+    --background-color:#A3A3CC;
+    --accent-color: #5C5C99;
+    --color:purple;
+    --light-color:beige;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: poppins, sans-serif;
+}
+
+header{
+    width: 100%;
+    padding-block: 1rem;
+    box-shadow: 0 4px 5px rgba(245, 245, 220, 0.637);
+    position: sticky;
+    top: 0;
+    background-color:rgba(255, 255, 224, 0.007);
+}
+
+
+
+footer{
+    height: 100px;
+    width: 100%;
+    background-color: var(--background-color);
+}
+
+
+section{
+
+    padding-block: 5rem;
+    border-bottom: 1px solid;
+
+}
+
+
+.container{
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: 1rem;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo a{
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.5rem;
+    color: var(--accent-color);
+    
+}
+
+.nav-menu{
+    display: none;
+}
+.nav-menu a{
+    text-decoration: none ;
+    color: var(--light-color);
+    font-weight: 400;
+    background-color: var(--accent-color);
+    box-shadow: 0 5px 5px var(--primary-color);
+    padding: 0.25rem 1rem;
+    border-radius: 20px;
+
+}
+
+.nav-menu a:hover{
+    background-color: #68BA7F;
+}
+
+.hire-me{
+    background-color: var(--accent-color);
+    color: var(--light-color);
+    padding: 0.5rem 1.5rem;
+    border: none;
+    border-radius: 20px;
+    font-family:"poppins";
+
+}
+
+.hire-me:hover{
+    background-color: #68BA7F;
+}
+
+
+.about{
+    background-color:white;
+}
+
+.about-content h1{
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-block: 1.5rem;
+    color: black;
+
+}
+
+.about-content .badge{
+    background-color: white;
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    box-shadow: 0 5px 20px var(--background-color);
+    
+}
+
+.about-content .badge i{
+    font-size: 0.5rem;
+    color: rgb(11, 206, 70);
+
+}
+
+.about-content h1 span{
+    color: var(--secondary-color);
+    display: block;
+}
+
+.about-content p{
+    color:rgba(0, 0, 0, 0.918);
+    margin-bottom: 2rem;
+}
+
+
+.about-content .about-button {
+    display:flex;
+    gap: 1.5rem;
+}
+
+.about-button .project-btn{
+    color: var(--light-color);
+    background-color: var(--accent-color);
+    padding: 0.65rem 1.75rem;
+    border: none;
+    border-radius: 30px;
+    font-family:"poppins";
+    text-decoration: none;
+    gap: 2rem;
+    box-shadow: 0 0 12px var(--primary-color);
+}
+
+.about-button .project-btn:hover{
+    background-color: #68BA7F;
+}
+
+.about-button .contact-btn{
+    color: var(--accent-color);
+    padding: 0.65rem 1.75rem;
+    border: 3px solid var(--accent-color);
+    border-radius: 30px;
+    font-family:"poppins";
+    text-decoration: none;
+    gap: 1rem;
+}
+
+.about-button .contact-btn:hover{
+    text-decoration: underline;
+}
+
+.about-content .socials{
+    gap: 1rem;
+    display: flex;
+    align-items: center;
+    margin-block: 1rem;
+
+}
+
+.about-content .socials a{
+    color: var(--accent-color);
+    background-color: var(--light-color);
+    height:2rem ;
+    width: 2rem;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    display: flex;
+    border-radius: 50%;
+    font-size:0.8rem;
+}
+
+.about-content .socials a:hover{
+    color:lawngreen;
+}
+
+.about-grid{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+
+}
+
+.about-image img{
+    width: 100%;
+    height: auto;
+    border-radius: 32px;
+}
+
+/*stat projects*/
+.project{
+    background-color: var(--accent-color);
+}
+
+.project-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.stat h3{
+    font-weight: 700;
+    font-size: 2.5rem;
+    color:var(--light-color)
+
+}
+
+.stat p{
+    color:var(--light-color);
+
+}
+
+
+@media (min-width:768px) {
+    .nav-menu{
+        display: flex;
+        gap:1.5rem;
+    }
+
+    .about-content h1 {
+    font-size: 3rem;
+    }
+
+    .about-grid{
+        grid-template-columns: 1fr 1fr ;
+    }
+
+    .about-image img{
+        height:100%;
+        object-fit: cover;
+        gap: 5rem;
+    }
+
+    .project-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    gap: 2rem;
+    }
+
+}
+
+
