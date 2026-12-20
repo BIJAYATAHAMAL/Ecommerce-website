@@ -43,6 +43,29 @@ section{
 
 }
 
+.section-header{
+    text-align: center;
+    max-width: 600px;
+    margin-inline: auto;
+    margin-bottom: 4rem;
+}
+
+.section-header h2{
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    margin-top: 0.5;
+}
+
+.section-tag{
+    color:white;
+    background-color:var(--accent-color);
+    padding: 0.5rem 1.5rem;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    border-radius: 20px;
+    font-weight: 500;
+
+}
 
 .container{
     max-width: 1200px;
@@ -70,17 +93,16 @@ section{
 }
 .nav-menu a{
     text-decoration: none ;
-    color: var(--light-color);
+    color: var(--accent-color);
     font-weight: 400;
+}
+
+.nav-menu a:hover{
     background-color: var(--accent-color);
     box-shadow: 0 5px 5px var(--primary-color);
     padding: 0.25rem 1rem;
     border-radius: 20px;
-
-}
-
-.nav-menu a:hover{
-    background-color: #68BA7F;
+    color: white;
 }
 
 .hire-me{
@@ -212,28 +234,21 @@ section{
     border-radius: 32px;
 }
 
-/*stat projects*/
+/*project*/
 .project{
-    background-color: var(--accent-color);
+    background-color:white;
 }
 
 .project-grid{
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 2rem;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
 }
 
-.stat h3{
-    font-weight: 700;
-    font-size: 2.5rem;
-    color:var(--light-color)
-
+.project-card{
+    background-color: var(--accent-color);
 }
 
-.stat p{
-    color:var(--light-color);
-
-}
 
 
 @media (min-width:768px) {
@@ -256,10 +271,10 @@ section{
         gap: 5rem;
     }
 
-    .project-grid{
+    .project-card{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr ;
-    gap: 2rem;
+    gap: 1.5rem;
     }
 
 }
