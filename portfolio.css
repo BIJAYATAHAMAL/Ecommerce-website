@@ -15,7 +15,7 @@
 }
 
 body{
-    font-family: poppins, sans-serif;
+    font-family: "poppins", sans-serif;
 }
 
 header{
@@ -234,22 +234,92 @@ section{
     border-radius: 32px;
 }
 
-/*project*/
-.project{
+/*service*/
+.service{
     background-color:white;
 }
 
-.project-grid{
+.service-grid{
     display: grid;
     grid-template-columns: 1fr;
     gap: 1.5rem;
 }
 
-.project-card{
-    background-color: var(--accent-color);
+.service-card{
+    background-color:white;
+    padding: 2.5rem 2rem;
+    border: 2px solid var(--color);
+    border-radius: 20px;
+    transition:all 0.3s ease;
+    font-weight: 300;
+    box-shadow: 2px  ;
 }
 
+.service-card:hover{
+    background-color:var(--accent-color);
+    transform: translateY(-12px);
+    color: white;
+}
 
+.service-card .icon{
+    padding: 0.5rem;
+    background-color: white;
+    width:max-content;
+    font-size: 1.5rem;
+    border-radius: 10px;
+    color: var(--accent-color);
+}
+
+.service-card h3{
+    margin-block: 1rem;
+}
+
+/*project*/
+
+.project-card{
+    border: 1px solid black;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: rgba(250, 250, 210, 0.664);
+}
+
+.project-image img{
+    width: 100%;
+    height:200px;
+    object-fit: cover;
+}
+
+.project-content{
+    padding: 1.25rem;
+}
+
+.project-content h3{
+    font-size: 1.25rem;
+    margin-top: 0.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.project-content p{
+    color: black;
+    font-size: 0.75rem;
+}
+
+.project-content .tags{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    
+}
+
+.project-content .tags span{
+    padding:0.25rem 1rem;
+    font-size: 0.8rem;
+    background-color:whitesmoke;
+    border-radius: 20px;
+    color:black;
+    border: 1px solid rgba(245, 245, 245, 0.829);
+    font-weight: 600;
+}
 
 @media (min-width:768px) {
     .nav-menu{
@@ -271,11 +341,10 @@ section{
         gap: 5rem;
     }
 
-    .project-card{
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr ;
-    gap: 1.5rem;
+    .service-grid{
+        grid-template-columns: repeat(4,1fr);
     }
+
 
 }
 
