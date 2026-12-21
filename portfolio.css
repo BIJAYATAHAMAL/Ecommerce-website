@@ -13,6 +13,9 @@
     padding:0;
     box-sizing: border-box;
 }
+html{
+    scroll-behavior: smooth;
+}
 
 body{
     font-family: "poppins", sans-serif;
@@ -30,17 +33,17 @@ header{
 
 
 footer{
-    height: 100px;
     width: 100%;
-    background-color: var(--background-color);
+    background-color: var(--accent-color);
+    padding-block: 1rem;
+    color: white;
+    font-size: 0.8rem;
+    text-align: center;
 }
 
 
 section{
-
     padding-block: 5rem;
-    border-bottom: 1px solid;
-
 }
 
 .section-header{
@@ -75,7 +78,7 @@ section{
 
 .nav{
     display: flex;
-    justify-content: space-between;
+    justify-content: space-evenly;
     align-items: center;
     text-decoration: none;
 }
@@ -119,12 +122,27 @@ section{
     background-color: #68BA7F;
 }
 
+.Download{
+    background-color: var(--accent-color);
+    color: var(--light-color);
+    padding: 0.5rem 1.5rem;
+    border: none;
+    border-radius: 20px;
+    font-family:"poppins";
 
-.about{
+}
+
+.Download:hover{
+    background-color: #68BA7F;
+}
+
+/*about*/
+
+.home{
     background-color:white;
 }
 
-.about-content h1{
+.home-content h1{
     font-size: 2.5rem;
     font-weight: 700;
     margin-block: 1.5rem;
@@ -132,7 +150,7 @@ section{
 
 }
 
-.about-content .badge{
+.home-content .badge{
     background-color: white;
     padding: 0.5rem 1.5rem;
     border-radius: 20px;
@@ -144,29 +162,29 @@ section{
     
 }
 
-.about-content .badge i{
+.home-content .badge i{
     font-size: 0.5rem;
     color: rgb(11, 206, 70);
 
 }
 
-.about-content h1 span{
+.home-content h1 span{
     color: var(--secondary-color);
     display: block;
 }
 
-.about-content p{
+.home-content p{
     color:rgba(0, 0, 0, 0.918);
     margin-bottom: 2rem;
 }
 
 
-.about-content .about-button {
+.home-content .home-button {
     display:flex;
     gap: 1.5rem;
 }
 
-.about-button .project-btn{
+.home-button .project-btn{
     color: var(--light-color);
     background-color: var(--accent-color);
     padding: 0.65rem 1.75rem;
@@ -178,11 +196,11 @@ section{
     box-shadow: 0 0 12px var(--primary-color);
 }
 
-.about-button .project-btn:hover{
+.home-button .project-btn:hover{
     background-color: #68BA7F;
 }
 
-.about-button .contact-btn{
+.home-button .contact-btn{
     color: var(--accent-color);
     padding: 0.65rem 1.75rem;
     border: 3px solid var(--accent-color);
@@ -192,11 +210,11 @@ section{
     gap: 1rem;
 }
 
-.about-button .contact-btn:hover{
+.home-button .contact-btn:hover{
     text-decoration: underline;
 }
 
-.about-content .socials{
+.home-content .socials{
     gap: 1rem;
     display: flex;
     align-items: center;
@@ -204,7 +222,7 @@ section{
 
 }
 
-.about-content .socials a{
+.home-content .socials a{
     color: var(--accent-color);
     background-color: var(--light-color);
     height:2rem ;
@@ -217,26 +235,67 @@ section{
     font-size:0.8rem;
 }
 
-.about-content .socials a:hover{
+.home-content .socials a:hover{
     color:lawngreen;
 }
 
-.about-grid{
+.home-grid{
     display: grid;
     grid-template-columns: 1fr;
     gap: 3rem;
 
 }
 
-.about-image img{
+.home-image img{
     width: 100%;
     height: auto;
     border-radius: 32px;
 }
 
+/*about*/
+.about-grid{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    
+}
+
+.about-image img{
+    height: 400px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.about-content .about-badge{
+    background-color:#5c5c99e3;
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    display: inline-flex;
+    align-items: center;
+    box-shadow: 0 5px 20px #4c4d4f29;
+    gap: 0.5rem;
+    color:white;
+    font-weight: 500;
+    text-transform: uppercase;
+
+}
+
+.about-content h2{
+    font-size: 1.75rem;
+    text-align:left;
+}
+
+.about-content p{
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    text-align: justify;
+}
+
 /*service*/
 .service{
-    background-color:white;
+    background-color:rgba(245, 245, 245, 0.74);
 }
 
 .service-grid{
@@ -246,7 +305,7 @@ section{
 }
 
 .service-card{
-    background-color:white;
+    background-color:rgba(255, 255, 255, 0.658);
     padding: 2.5rem 2rem;
     border: 2px solid var(--color);
     border-radius: 20px;
@@ -276,11 +335,23 @@ section{
 
 /*project*/
 
+.project-grid{
+    gap: 2.5rem;
+    display: grid;
+    grid-template-columns: 1fr;
+
+}
+
 .project-card{
-    border: 1px solid black;
+    border: 1px solid #3132332c;
     border-radius: 20px;
     overflow: hidden;
-    background-color: rgba(250, 250, 210, 0.664);
+    background-color: white;
+    transition:all 0.3s ease;
+}
+.project-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px #44008020;
 }
 
 .project-image img{
@@ -321,21 +392,147 @@ section{
     font-weight: 600;
 }
 
+.project-content .category{
+    font-weight: 600;
+    color: var(--accent-color);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.8rem;
+
+}
+
+
+/* skill*/
+
+.skill-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr ;
+    gap: 2.5rem;
+    
+}
+
+.skill-card{
+    border:2px solid var(--color);
+    border-radius: 20px;
+    background-color:white;
+    height: 190px;
+    width: 190px;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    animation: slideLeftToRight 8s linear infinite;
+}
+
+.skill-card:hover{
+    background-color:#A3A3CC;
+    text-transform: uppercase;
+    
+}
+
+.skill-card .icon i {
+    font-size: 65px;
+}
+
+.skill-card .icon p {
+    font-size: 20px;
+    color:black;
+    font-weight: 600;
+}
+/*info-item*/
+.info-item{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border: 1px solid var(--accent-color);
+    padding: 1rem;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+}
+
+.info-item .icon{
+    background-color: #d1d1f1;
+    height: 48px;
+    width: 48px;
+    display: flex;
+    color:var(--accent-color);
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 1.25rem;
+}
+
+/*contact*/
+.contact-grid{
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 1fr;
+}
+
+.contact-form{
+    box-shadow: 0 5px 20px var(--background-color);
+    padding: 2rem  ;
+    border-radius: 20px;
+    
+}
+
+.form-row{
+    display: grid;
+    align-items: center;
+    grid-template-columns: repeat(2,1fr);
+    gap: 1rem;
+    width: 100%;
+
+
+}
+
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    padding: 1rem 1.5rem;
+    color:whitesmoke;
+    background-color:#e5e5f7;
+    border: 2px solid var(--secondary-color);
+    border-radius: 10px;
+}
+
+.contact-form textarea{
+    resize: vertical;
+}
+
+.contact-form label{
+    margin-bottom: 0.5rem;
+    margin-top: 1rem;
+    display: block;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.contact-form input[type="submit"]{
+    background-color:var(--accent-color);
+    color:white;
+    font-size: 1rem;
+    margin-top: 1rem;
+    border-radius: 30px;
+    box-shadow:0 5px 20px var(--primary-color);
+}
+
+
 @media (min-width:768px) {
     .nav-menu{
         display: flex;
         gap:1.5rem;
     }
 
-    .about-content h1 {
+    .home-content h1 {
     font-size: 3rem;
     }
 
-    .about-grid{
+    .home-grid{
         grid-template-columns: 1fr 1fr ;
     }
 
-    .about-image img{
+    .home-image img{
         height:100%;
         object-fit: cover;
         gap: 5rem;
@@ -345,7 +542,53 @@ section{
         grid-template-columns: repeat(4,1fr);
     }
 
+    .project-grid{
+        grid-template-columns: repeat(3,1fr);
+    }
+
+    .skill-grid{
+        grid-template-columns:repeat(6,1fr) ;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+
+    }
+
+    .contact-grid{
+        grid-template-columns: 1fr 2fr;
+    }
+
+    .about-grid{
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .about-image img{
+        height: 100%;
+    }
+
+
 
 }
 
 
+@keyframes slideLeftToRight {
+  from {
+    transform: translate3d(-100px, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/*top*/
+
+
+.top{
+    position: fixed;
+    right: 10px;
+    bottom: 10px;
+    padding: 0.8rem 0.9rem;
+    background-color:var(--accent-color);
+    border-radius: 50%;
+    border: 1px solid var(--color);
+}
